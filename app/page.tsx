@@ -1,7 +1,6 @@
-import Link from "next/link";
 import LineageTree from "./lineage-tree";
-import { ContactLink, ExternalLink } from "./components";
-import { profile, projects } from "./site-data";
+import { ContactLink } from "./components";
+import { profile } from "./site-data";
 
 export default function Home() {
   return (
@@ -30,31 +29,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <section aria-label="Projects">
-        <ul className="home-projects">
-          {projects.map((project) => (
-            <li key={project.slug}>
-              <article className="home-project" aria-labelledby={`${project.slug}-title`}>
-                <h2 id={`${project.slug}-title`}>
-                  <Link href={`/projects#${project.slug}`}>{project.title}</Link>
-                  {" - "}
-                  <span className="home-project-summary">{project.summary}</span>
-                </h2>
-                <div className="project-links" aria-label={`${project.title} links`}>
-                  {project.links.map((link) => (
-                    <ExternalLink key={link.href} href={link.href}>
-                      {link.label} <span aria-hidden="true">↗</span>
-                    </ExternalLink>
-                  ))}
-                </div>
-              </article>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-
     </main>
   );
 }

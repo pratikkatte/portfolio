@@ -15,6 +15,7 @@ const contactIcons = {
 };
 
 const nav = [
+  { label: "Projects", href: "/projects" },
   { label: "Writing", href: "/writing" },
 ];
 
