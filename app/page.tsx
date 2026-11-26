@@ -22,13 +22,28 @@ export default function Home() {
         </div>
 
         <div className="intro-bio">
-          <img className="intro-portrait" src="/images/pratik.jpg" alt="Pratik Katte" width="112" height="136" />
-          <div>
-            <p>My work spans evolutionary genomics, generative AI, and scientific visualization. I’m interested in building generative models for biological inference and making complex biological data easier to explore and use.</p>
-            <p>Before my current research, I worked on clinical AI and thermal imaging tools at Niramai. I’ve also explored scientific curation with LLMs, creative coding, and a recycling startup.</p>
+          <Biography />
+        </div>
+        <div className="compact-bio">
+          <button type="button" popoverTarget="biography">About me</button>
+          <div id="biography" popover="auto" aria-label="About Pratik Katte">
+            <Biography />
+            <button type="button" popoverTarget="biography" popoverTargetAction="hide">Close</button>
           </div>
         </div>
       </section>
     </main>
+  );
+}
+
+function Biography() {
+  return (
+    <div className="bio-content">
+      <img className="intro-portrait" src="/images/pratik.jpg" alt="Pratik Katte" width="112" height="136" />
+      <div>
+        <p>My work spans evolutionary genomics, generative AI, and scientific visualization. I’m interested in building generative models for biological inference and making complex biological data easier to explore and use.</p>
+        <p>Before my current research, I worked on clinical AI and thermal imaging tools at Niramai. I’ve also explored scientific curation with LLMs, creative coding, and a recycling startup.</p>
+      </div>
+    </div>
   );
 }
