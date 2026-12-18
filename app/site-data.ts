@@ -304,6 +304,13 @@ export const talks = [
 
 export const writing = [
   {
+    title: "An optimal Bayesian Agent",
+    summary:
+      "Exploring the theoretical foundations of rationality, probabilistic reasoning, and interpretable intelligence.",
+    topic: "Bayesian reasoning",
+    href: "https://pratikkatte.substack.com/p/an-optimal-bayesian-agent",
+  },
+  {
     title: "Permutation Symmetry in Graphs: Why Node Ordering Shouldn’t Matter",
     summary:
       "Permutation invariance, equivariance, and automorphisms—and why node ordering matters for learning over phylogenetic trees and ancestral recombination graphs.",
