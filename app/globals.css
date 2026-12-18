@@ -108,7 +108,10 @@ body:has(.home) .site-footer {
 .publication-item strong { font-weight: 500; }
 .publication-item > a, .writing-item > a { font-size: 14px; }
 .talks-heading { margin-top: 50px; }
-.writing-image { float: right; width: 240px; height: 150px; object-fit: cover; margin: 0 0 20px 36px; border: 1px solid var(--line); }
+.writing-item { padding: 16px 0; }
+.writing-item h2 { margin-bottom: 6px; }
+.writing-item p { margin-bottom: 0; }
+.writing-image { float: right; width: 240px; height: 150px; object-fit: cover; margin: 0 0 0 36px; border: 1px solid var(--line); }
 .article-shell { max-width: 760px; }
 .article-header { border-bottom: 1px solid var(--line); padding-bottom: 32px; }
 .article-kicker, .article-meta { color: var(--muted); font-size: 12px; }
@@ -142,6 +145,7 @@ body:has(.home) .site-footer {
   .contact-links { gap: 14px; }
   .contact-link { font-size: 12px; }
   .project-image, .writing-image { float: none; width: 100%; height: auto; margin: 0 0 24px; }
+  .writing-image { margin-bottom: 12px; }
   .project-gallery img { height: auto; max-height: 300px; }
   .site-footer { align-items: flex-start; flex-direction: column; gap: 16px; }
   h1 { font-size: 34px; }
