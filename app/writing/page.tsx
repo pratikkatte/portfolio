@@ -18,7 +18,7 @@ export default function WritingPage() {
       <ul className="writing-list">
         {writing.map((post) => (
           <li className="writing-item" id={slugify(post.title)} key={post.title}>
-            {post.href === "/writing#wepp" ? <span id="wepp" /> : null}
+            {post.href === "/writing/wepp" ? <span id="wepp" /> : null}
             {post.image ? <img className="writing-image" src={post.image} alt="" /> : null}
             <h2><ExternalLink href={post.href}>{post.title}</ExternalLink></h2>
             <p>{post.summary}</p>

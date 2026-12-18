@@ -352,7 +352,7 @@ export const writing = [
     summary:
       "Why wastewater can provide early public-health signals, and how WEPP resolves haplotypes.",
     topic: "Public health genomics",
-    href: "/writing#wepp",
+    href: "/writing/wepp",
     image: "/images/wepp-workflow.png",
   },
   {
@@ -360,7 +360,7 @@ export const writing = [
     summary:
       "A hackathon-winning tool for surfacing biomolecular structures from new preprints.",
     topic: "Scientific AI",
-    href: "/writing#structhunt",
+    href: "/writing/structhunt",
     image: "/images/structhunt_team.jpg",
   },
   {
