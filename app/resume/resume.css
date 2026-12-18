@@ -1,0 +1,41 @@
+body:has(.resume) :is(.site-header, .site-footer) { display: none; }
+.resume nav {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  height: 56px;
+  padding-inline: clamp(12px, 4vw, 48px);
+  background: var(--page);
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+}
+.resume nav a { text-decoration: none; justify-self: start; }
+.resume nav a:hover { text-decoration: underline; }
+.resume nav a:last-child { justify-self: end; }
+.resume h1 { margin: 0; font-size: 22px; letter-spacing: 0; }
+.resume { min-height: 100dvh; background: #efefea; }
+.resume nav { height: 64px; padding-inline: max(16px, (100% - 1040px) / 2); }
+.resume nav a:last-child {
+  padding: 7px 14px;
+  border-radius: 6px;
+  background: var(--link);
+  color: white;
+}
+.resume nav a:last-child:hover { background: var(--link-hover); text-decoration: none; }
+.resume-sheets { width: min(900px, 96%); margin: auto; padding-block: clamp(10px, 3vw, 36px); }
+.resume-sheets .react-pdf__Document { display: grid; gap: 26px; }
+.resume-sheets .react-pdf__Page {
+  min-height: auto;
+  aspect-ratio: 17 / 22;
+  box-shadow: 0 1px 3px #243b3014, 0 10px 32px #243b300d;
+  outline: 1px solid #243b3010;
+}
+@media (max-width: 540px) {
+  .resume nav { height: 54px; font-size: 13px; padding-inline: 10px; }
+  .resume h1 { font-size: 19px; }
+  .resume nav a:last-child { padding: 6px 9px; }
+  .resume-sheets .react-pdf__Document { gap: 12px; }
+}
