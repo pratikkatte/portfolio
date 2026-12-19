@@ -304,6 +304,12 @@ export const talks = [
 
 export const writing = [
   {
+    title: "Does Biology Have a Center?",
+    summary: "Rethinking the gene-centric view of life.",
+    topic: "Biology",
+    href: "/writing/does-biology-have-a-center",
+  },
+  {
     title: "An optimal Bayesian Agent",
     summary:
       "Exploring the theoretical foundations of rationality, probabilistic reasoning, and interpretable intelligence.",
