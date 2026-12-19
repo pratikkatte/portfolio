@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { articleMetadata } from "../article-metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { ExternalLink } from "../../components";
@@ -6,10 +6,11 @@ import { ExternalLink } from "../../components";
 const subtitle =
   "A Hackathon-winning project to build a tool to help researchers in structural biology to find the structure of a protein.";
 
-export const metadata: Metadata = {
+export const metadata = articleMetadata({
+  slug: "structhunt",
   title: "StructHunt",
   description: subtitle,
-};
+});
 
 export default function StructHuntArticle() {
   return (

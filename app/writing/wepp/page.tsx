@@ -1,15 +1,16 @@
-import type { Metadata } from "next";
+import { articleMetadata } from "../article-metadata";
 import Image from "next/image";
 import Link from "next/link";
 import { ExternalLink } from "../../components";
 
 const title = "WEPP: Wastewater Epidemiology using Phylogenetic Placement";
 
-export const metadata: Metadata = {
+export const metadata = articleMetadata({
+  slug: "wepp",
   title,
   description:
     "Why wastewater can provide early public-health signals, and how WEPP resolves haplotypes.",
-};
+});
 
 export default function WeppArticle() {
   return (

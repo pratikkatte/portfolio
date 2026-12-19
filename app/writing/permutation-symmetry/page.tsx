@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import { articleMetadata } from "../article-metadata";
 import Link from "next/link";
 import type { Attributes, HTMLAttributes, ReactNode } from "react";
 
@@ -18,11 +18,12 @@ declare module "react" {
   }
 }
 
-export const metadata: Metadata = {
+export const metadata = articleMetadata({
+  slug: "permutation-symmetry",
   title: "Permutation Symmetry in Graphs: Why Node Ordering Shouldn’t Matter",
   description:
     "Understanding permutation invariance, equivariance, and automorphisms in graphs, phylogenetic trees, and ancestral recombination graphs.",
-};
+});
 
 function Equation({ children, label }: { children: ReactNode; label: string }) {
   return <div className="graph-equation"><math display="block" aria-label={label}>{children}</math></div>;

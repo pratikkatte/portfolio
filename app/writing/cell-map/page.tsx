@@ -1,12 +1,13 @@
-import type { Metadata } from "next";
+import { articleMetadata } from "../article-metadata";
 import Link from "next/link";
 import { ExternalLink } from "../../components";
 
-export const metadata: Metadata = {
+export const metadata = articleMetadata({
+  slug: "cell-map",
   title: "CellMap: Making Biology Feel Like a Place",
   description:
     "A project note on CellMap and the idea of making biology explorable from the inside.",
-};
+});
 
 export default function CellMapArticle() {
   return (

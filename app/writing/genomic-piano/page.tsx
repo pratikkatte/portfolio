@@ -1,12 +1,13 @@
-import type { Metadata } from "next";
+import { articleMetadata } from "../article-metadata";
 import Link from "next/link";
 import { ExternalLink } from "../../components";
 
-export const metadata: Metadata = {
+export const metadata = articleMetadata({
+  slug: "genomic-piano",
   title: "Genomic Piano: What Does DNA Sound Like?",
   description:
     "A project note on turning genomic sequences into sound and exploring whether biological patterns can become audible patterns.",
-};
+});
 
 export default function GenomicPianoArticle() {
   return (
