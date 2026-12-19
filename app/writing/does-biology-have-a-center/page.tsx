@@ -39,7 +39,7 @@ export default function BiologyArticle() {
         </header>
 
         <div className="article-body">
-          <p><em>(This is an ongoing and ever-evolving blog. I’ll keep coming back to it as I read more, discuss these ideas with others, and perhaps question some of my own assumptions along the way. If you have thoughts, disagree with something, or have something interesting for me to read, feel free to reach out. I’d love to discuss.)</em></p>
+          <p style={{ fontSize: "14px" }}><em>(This is an ongoing and ever-evolving blog. I’ll keep coming back to it as I read more, discuss these ideas with others, and perhaps question some of my own assumptions along the way. If you have thoughts, disagree with something, or have something interesting for me to read, feel free to reach out. I’d love to discuss.)</em></p>
 
           <p>I find it fascinating how certain patterns we observe in the macroscopic world seem to appear in the microscopic world. The Earth and other planets orbit the Sun. At an atomic level, electrons occupy orbitals around a nucleus composed of protons and neutrons. At a cellular level, we often perceive the nucleus as the central component of the cell. Although these systems operate at vastly different scales and through different mechanisms, there are some common principles underlying their organization.</p>
 
