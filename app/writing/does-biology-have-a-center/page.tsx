@@ -4,7 +4,30 @@ import Link from "next/link";
 const title = "Does Biology Have a Center?";
 const subtitle = "Rethinking the gene-centric view of life.";
 
-export const metadata: Metadata = { title, description: subtitle };
+const preview = {
+  title,
+  description: subtitle,
+  images: [
+    {
+      url: "/cosmos-to-cell.jpg",
+      width: 1200,
+      height: 630,
+      alt: "Planetary orbits flow into the folded membranes surrounding a cell’s nucleus.",
+    },
+  ],
+};
+
+export const metadata: Metadata = {
+  title,
+  description: subtitle,
+  openGraph: {
+    ...preview,
+    type: "article",
+    siteName: "Pratik Katte",
+    url: "/writing/does-biology-have-a-center",
+  },
+  twitter: { ...preview, card: "summary_large_image" },
+};
 
 export default function BiologyArticle() {
   return (
