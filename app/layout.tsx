@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://pratikkatte.com"),
+  metadataBase: new URL("https://www.pratikkatte.com"),
   title: {
     default: "Pratik Katte | Research and AI Portfolio",
     template: "%s | Pratik Katte",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     title: "Pratik Katte | Research and AI Portfolio",
     description:
       "Evolutionary genomics, applied AI, public-health surveillance, and product-minded research tooling.",
-    url: "https://pratikkatte.com",
+    url: "https://www.pratikkatte.com",
     siteName: "Pratik Katte",
     images: [
       {
