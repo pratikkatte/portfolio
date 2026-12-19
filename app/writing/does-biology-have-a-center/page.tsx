@@ -1,19 +1,22 @@
+import Image from "next/image";
 import { articleMetadata } from "../article-metadata";
 import Link from "next/link";
 
 const title = "Does Biology Have a Center?";
 const subtitle = "Rethinking the gene-centric view of life.";
 
+const banner = {
+  url: "/biology-center.jpg",
+  width: 1536,
+  height: 1024,
+  alt: "A scientist wonders whether DNA is the center of life, comparing the solar system with DNA, cells, tissues, a heart and a butterfly.",
+};
+
 export const metadata = articleMetadata({
   slug: "does-biology-have-a-center",
   title,
   description: subtitle,
-  image: {
-    url: "/cosmos-to-cell.jpg",
-    width: 1200,
-    height: 630,
-    alt: "Planetary orbits flow into the folded membranes surrounding a cell’s nucleus.",
-  },
+  image: banner,
 });
 
 export default function BiologyArticle() {
@@ -24,6 +27,15 @@ export default function BiologyArticle() {
           <p className="article-kicker">Biology / Essay</p>
           <h1>{title}</h1>
           <p><em>{subtitle}</em></p>
+          <Image
+            src={banner.url}
+            alt={banner.alt}
+            width={banner.width}
+            height={banner.height}
+            className="mt-6 h-auto w-full"
+            sizes="(max-width: 800px) 100vw, 800px"
+            preload
+          />
         </header>
 
         <div className="article-body">
